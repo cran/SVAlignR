@@ -1,6 +1,6 @@
 Package: SVAlignR
-Version: 0.9.2
-Date: 2025-09-20
+Version: 0.10.5
+Date: 2026-09-25
 Title: Recovering Structure of Long Molecules from Structural Variation
         Data
 Authors@R: person(given = c("Kevin", "R."), family = "Coombes",
@@ -14,10 +14,10 @@ Imports: methods, graphics, grDevices, oompaBase, Biostrings,
 Suggests: msa, viridisLite, R.rsp, knitr, rmarkdown
 VignetteBuilder: R.rsp
 License: Apache License (== 2.0)
-URL: http://oompa.r-forge.r-project.org/
+URL: http://silicovore.com/OOMPA/clonefinder.html
 NeedsCompilation: no
-Packaged: 2025-09-20 12:54:30 UTC; KRC
+Packaged: 2026-09-25 15:43:02 UTC; KRC
 Author: Kevin R. Coombes [aut, cre]
 Maintainer: Kevin R. Coombes <krc@silicovore.com>
 Repository: CRAN
-Date/Publication: 2025-09-24 08:40:02 UTC
+Date/Publication: 2026-09-25 17:00:09 UTC
