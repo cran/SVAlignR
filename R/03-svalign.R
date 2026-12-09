@@ -1,3 +1,6 @@
+### Stupid hack
+AAStringSet <- Biostrings::AAStringSet
+
 makeSubsMatrix <- function(match = 5, mismatch = -2) {
   if (!is.numeric(match) | !is.numeric(mismatch)) {
     stop("Both parameters must be numeric.\n")
@@ -60,10 +63,12 @@ alignCluster <- function(sequences, mysub = NULL, gapO = 10, gapE = 0.2) {
   alfa <- Cipher(seqs)
   enc  <- encode(alfa, seqs)                 # encode as though amino acids
   sva  <- try(align(enc, mysub, gapO, gapE), silent = TRUE) # align using ClustalW
+#  sva  <- align(enc, mysub, gapO, gapE) # align using ClustalW
   if (inherits(sva, "try-error")) {
-    warning("Alphabet exceeds 25 characters.")
+    warning(attr(sva, "condition")$message, "\n")
     return(NULL)
   }
+  cat(class(sva),"\n", file = stderr())
   cons <- decode(alfa, sva$cons)             # decode the consensus sequence
   back <- decode(alfa, sva$alignedOriginal)  # decode the aligned sequences
   rack <- strsplit(back, "-")

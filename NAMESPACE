@@ -10,12 +10,13 @@ importFrom("grDevices", "topo.colors")
 importFrom("stats", "aggregate",
            "hclust", "as.dendrogram",
            "as.dist", "cutree", "heatmap")
-importFrom("utils", "adist", "write.csv")
+importFrom("utils", "adist", "write.csv", "str")
 
 ### Computational models
 importFrom("NameNeedle", "needleScores", "defaultNeedleParams")
-#importFrom("msa", "msa", "msaConsensusSequence", "msaClustalW")
+importFrom("msa", "msa", "msaConsensusSequence", "msaClustalW")
 importFrom("Biostrings", "AAStringSet")
+export("AAStringSet")
 
 ### graphing
 importFrom("dendextend", "set", "%>%")
